@@ -99,7 +99,7 @@ export const stripeWebhookHandler = async (
     // send receipt
     try {
       const data = await resend.emails.send({
-        from: 'DigitalHippo <hello@joshtriedcoding.com>',
+        from: 'Giraffe <hello@tegabeeno.com>',
         to: [user.email],
         subject:
           'Thanks for your order! This is your receipt.',

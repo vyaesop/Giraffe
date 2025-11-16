@@ -24,9 +24,9 @@ export default buildConfig({
     user: 'users',
     bundler: webpackBundler(),
     meta: {
-      titleSuffix: '- DigitalHippo',
+      titleSuffix: '- Giraffe',
       favicon: '/favicon.ico',
-      ogImage: '/thumbnail.jpg',
+      ogImage: '/thumbnail.png',
     },
   },
   rateLimit: {
